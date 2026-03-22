@@ -1101,6 +1101,9 @@ strong {
    .avatar-placeholder img {
       width: 240px;
    }
+   .education-card{
+    gap: 0;
+   }
 }
 
 /* Tablet Portrait (768px and below) */

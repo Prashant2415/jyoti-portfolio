@@ -1,0 +1,83 @@
+/*Accordion*/
+.horizontal-accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 1rem;
+}
+
+/* Item */
+.accordion-item-custom {
+  border-radius: 12px;
+  overflow: hidden;
+  background: #0f223f;
+  transition: all 0.3s ease;
+}
+
+/* Active state (accent border) */
+.accordion-item-custom.active {
+  border-left: 4px solid #2dd4bf;
+}
+
+/* Button */
+.accordion-btn {
+  width: 100%;
+  padding: 18px 20px;
+  background: #0b1a33;
+  color: #ffffff;
+  border: none;
+  text-align: left;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.accordion-btn:hover {
+  background: #12264a;
+}
+
+.accordion-btn.active {
+  background: #0b1a33;
+}
+
+/* Content wrapper */
+.accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, padding 0.3s ease;
+  background: #0f223f;
+  padding: 0 20px;
+      text-align: left;
+}
+
+/* Open state */
+.accordion-content.open {
+  max-height: 200px; /* increase if needed */
+  padding: 15px 20px;
+}
+
+/* Body */
+.accordion-body {
+  color: #dbeafe;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/*Heading*/
+h1,
+h2,
+h3 {
+    font-family: "Playfair Display", serif !important;
+    font-weight: 700 !important;
+    color: var(--text);
+}
+
+h2::after{
+    display: block;
+    width: 60px;
+    height: 3px;
+    margin: 0.5rem auto 1.5rem;
+    border-radius: 2px;
+    background: red;
+}

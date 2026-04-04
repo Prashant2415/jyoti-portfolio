@@ -1,5 +1,5 @@
 import React from 'react';
-import aboutImage from '/img5.png'; // Add your photo here
+import aboutImage from '/JS.png'; // Add your photo here
 import doctorData from '../data/doctorData';
 
 const About = () => {
